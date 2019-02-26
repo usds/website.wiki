@@ -1,4 +1,4 @@
-Some content on the site has both a detail page and a carousel entry. For example, [people](https://github.com/usds/website-v2/tree/master/_people) and [projects](https://github.com/usds/website-v2/tree/master/_projects).
+Some content on the site has both a detail page and a carousel entry. For example, [people](https://github.com/usds/website/tree/master/_people) and [projects](https://github.com/usds/website/tree/master/_projects).
 
 At the beginning of each file name, you will notice a four-digit number, and, at the time of writing this, in increments of 100 or so. This naming convention controls order in which items appear in the carousel. Files at the top of the list—in other words, with a lower four-digit number—appear further to the left (closer to the start) of carousel.
 
@@ -15,7 +15,7 @@ _people/
    |- 0300_vivian-graubard.md
 ```
 
-Following the [instructions for adding people](https://github.com/usds/website-v2/wiki/Adding-People-(cards-and-pages)), we would create a new file for Jane. So Jane's information appears first in the carousel, we would name her file `0090_jane-doe.md`. 
+Following the [instructions for adding people](https://github.com/usds/website/wiki/Adding-People-(cards-and-pages)), we would create a new file for Jane. So Jane's information appears first in the carousel, we would name her file `0090_jane-doe.md`. 
 
 So now, the directory would be:
 
