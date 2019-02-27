@@ -16,7 +16,7 @@ banner_file_mobile: banner--people-projects-sm.svg
 people_page: true
 
 # Page link (Edit this)
-permalink: people/[FIRSTNAME]-[LASTNAME].html
+permalink: people/[FIRSTNAME]-[LASTNAME]
 
 # People Carousel and Page (Edit this)
 name: [FULL NAME]
