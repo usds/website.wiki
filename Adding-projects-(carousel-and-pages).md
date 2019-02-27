@@ -20,7 +20,7 @@ carousel_image_name: [IMAGE NAME HERE]
 # Project detail page (Edit this)
 title: "[PAGE TITLE HERE IN QUOTES]"
 agency: AGENCY NAME HERE
-permalink: projects/[project-name].html
+permalink: projects/[project-name]
 project_url: [OPTIONAL ENTER URL ex. (http://usds.gov)]
 
 # Impact statement (Edit this or remove section if not needed)
