@@ -2,7 +2,7 @@
 
 1. Create a .jpg or .gif image for the project in lowercase, replacing spaces with hyphens. The image must be a 1200px by 12000px square. The image will be for the carousel. You will use this image below.
 2. Save the image to the [images folders](https://github.com/usds/website/tree/master/images)
-3. Create a page in the [_project-drafts directory]https://github.com/usds/website/tree/master/_projects-drafts). The file name for the page should be `NNNN_project-name.md`. [Here is now the naming convention works](https://github.com/usds/website/wiki/File-naming-for-carousel-content). Below is a template to use for a new file.
+3. Create a page in the [_project-drafts directory](https://github.com/usds/website/tree/master/_projects-drafts). The file name for the page should be `NNNN_project-name.md`. [Here is now the naming convention works](https://github.com/usds/website/wiki/File-naming-for-carousel-content). Below is a template to use for a new file.
 
 ```markdown
 ---
