@@ -39,7 +39,7 @@ impact_statement:
 
 [WRITE ABOUT PROJECT HERE IN MARKDOWN]
 ```
-4. When the project page is ready, move the file into the [_projects directory](https://github.com/usds/website/tree/master/_projects).
+4. When the project page is ready, [move the file](https://help.github.com/en/articles/moving-a-file-to-a-new-location) into the [_projects directory](https://github.com/usds/website/tree/master/_projects).
 
 ## Impact statements
 
