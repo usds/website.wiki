@@ -1,5 +1,12 @@
 :house: [Tax Services Home](./Home)
 * Adding and Editing Content
+  * [Adding people (carousel and pages)](./Adding-People-(carousel-and-pages))
+  * [Adding projects (carousel and pages)](./Adding-projects-(carousel-and-pages))
+  * [File naming for carousel content](./File-naming-for-carousel-content)
+  * [Images: adding or editing](./Images:-Adding-or-Editing)
+  * [Images: creative direction & types](./Images:-Creative-Direction-&-Types)
+  * [Resources Page Content (WIP)](./Resources-Page-Content-(W.I.P.))
+  * [Writing YML](./Writing-YML)
 * [2022-2023 Refresh](./Refresh-2022-2023)
   * Meeting Notes
     * [Introduction](./Meeting-Introduction-2022-12-16): 2022-12-16
