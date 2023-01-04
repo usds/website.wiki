@@ -8,6 +8,7 @@
   * [Resources Page Content (WIP)](./Resources-Page-Content-(W.I.P.))
   * [Writing YML](./Writing-YML)
 * [2022-2023 Refresh](./Refresh-2022-2023)
-  * [Engineering Resources](./Engineering-Resources)
+  * [Discovery documents](./Discovery-Resources)
+  * [Engineering resources](./Engineering-Resources)
   * Meeting Notes
     * [Introduction](./Meeting-Introduction-2022-12-16): 2022-12-16
