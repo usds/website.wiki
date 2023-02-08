@@ -31,7 +31,7 @@ On the new Release page, you must first "choose" a tag. This may be the trickies
 
 _1. Click the `Choose a tag` button_ and a dropdown appears. The dropdown shows a list of existing tags, along with a text input. 
 
-_2. Type your new tag name in the dropdown's text box._ (See Guidance for more on tag names). As you type, the page dynamically searches for existing tags that match your input. But in our workflow we don't create the tags ahead of time. When your input is a new name (not used for any existing tags), the text at the bottom of the dropdown will change.
+_2. Type your new tag name in the dropdown's text box._ (See [Guidelines](#Guidelines) for more on tag names). As you type, the page dynamically searches for existing tags that match your input. But in our workflow we don't create the tags ahead of time. When your input is a new name (not used for any existing tags), the text at the bottom of the dropdown will change.
 
 _3. Click the `Create new tag ... on publish` text_ that appears at the bottom of the dropdown. You should see a small message `Excellent! This tag will be created from the target when you publish this release`.
 
@@ -41,7 +41,7 @@ Now you fill in all the metadata for the new Release.
 
 <img alt="GitHub page to create a Release" src="https://github.com/usds/website/blob/master/wiki-photos/release-details.png" width="70%">
 
-_1. Enter the Release's title._ (See Guidance for more on titles.)
+_1. Enter the Release's title._ (See [Guidelines](#Guidelines) for more on Release titles.)
 
 _2. Enter a description of the Release._ 
 
@@ -57,7 +57,7 @@ This will start automation that puts the contents identified by the new Release 
 
 If the new content is problematic, broken, does not render as expected, etc. you can "undo" this process by following THESE INSTRUCTIONS TBD.
 
-You can also check the status by clicking the `Actions` tab near the top of any repo page. IMAGE A history of automation runs is shown. The top item should have your newly published Release's TITLE/TAG. A green checkmark indicates successful completion. OTHERS
+You can check the automation status by clicking the `Actions` tab near the top of any repo page. IMAGE A history of automation runs is shown. The top item should have your newly published Release's title. A green checkmark indicates successful completion. A red X indicates a failure. Various yellow icons indicate that the automation is actively running.
 
 Diagnosing and troubleshooting automation problems is beyond the scope of this document.
 
