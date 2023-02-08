@@ -55,10 +55,16 @@ This will start automation that puts the contents identified by the new Release 
 
 [https://usds.gov/ref.txt](https://usds.gov/ref.txt) displays the tag name for the content that is on the site. When the automation completes, you can refresh this page to see the tag name you created for the newly published Release.
 
-If the new content is problematic, broken, does not render as expected, etc. you can "undo" this process by following THESE INSTRUCTIONS.
+If the new content is problematic, broken, does not render as expected, etc. you can "undo" this process by following THESE INSTRUCTIONS TBD.
 
 You can also check the status by clicking the `Actions` tab near the top of any repo page. IMAGE A history of automation runs is shown. The top item should have your newly published Release's TITLE/TAG. A green checkmark indicates successful completion. OTHERS
 
 Diagnosing and troubleshooting automation problems is beyond the scope of this document.
 
 # Guidelines
+
+Tag names must be unique. There is no need to follow the Tagging Suggestions that appear on the GitHub page; they are more relevant to software versioning. Tag names should be relatively brief. Use only letters, numbers, dashes, and periods. Tag names can describe the content, and/or indicate the order of releases by including sequential numbers or dates.
+
+As the word implies, the title of a Release is a human-friendly summary of the Release written in plain English. It may be convenient to include the tag name as part of the Release title.
+
+As the markdown editor on the page indicates, the Release description is a place for information that is as fancy and extensive as you need.
