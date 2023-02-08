@@ -68,3 +68,7 @@ Tag names must be unique. There is no need to follow the Tagging Suggestions tha
 As the word implies, the title of a Release is a human-friendly summary of the Release written in plain English. It may be convenient to include the tag name as part of the Release title.
 
 As the markdown editor on the page indicates, the Release description is a place for information that is as fancy and extensive as you need.
+
+Feel free to attach files to the page for creating Releases. If you wish you can save a draft Release rather than publishing, but the Release contents will not go to usds.gov unless/until the Release is published.
+
+Except for the specific instructions given here, don't change any of the defaults for any of the settings when creating a Release.
