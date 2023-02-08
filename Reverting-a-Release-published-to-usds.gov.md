@@ -1,6 +1,8 @@
 # Background
 
-In a situation where the content placed on `usds.gov` through [this process](./publishing-a-release-to-usds.gov) is problematic for some reason, the following steps will change `usds.gov` back to the previously published Release. Remember that https://usds.gov/ref.txt can be used to determine what Release is currently on the site.
+In a situation where the content placed on `usds.gov` through [this process](./publishing-a-release-to-usds.gov) is problematic for some reason, the following steps will change `usds.gov` back to the previously published Release. 
+
+Remember that https://usds.gov/ref.txt can be used to determine what Release is currently on the site.
 
 # Instructions
 
