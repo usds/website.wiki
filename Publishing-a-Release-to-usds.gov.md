@@ -51,11 +51,11 @@ _4. Click the green `Publish release` button_ at the bottom.
 
 This will start automation that puts the contents identified by the new Release tag onto usds.gov. The process typically takes about 90 seconds.
 
-# Checking results and automation details
+# Checking results and automation status
 
 [https://usds.gov/ref.txt](https://usds.gov/ref.txt) displays the tag name for the content that is on the site. When the automation completes, you can refresh this page to see the tag name you created for the newly published Release.
 
-If the new content is problematic, broken, does not render as expected, etc. you can "undo" this process by following THESE INSTRUCTIONS TBD.
+If the new content is problematic, broken, does not render as expected, etc. you can "undo" this process by following [this process](./Reverting-a-Release-published-to-usds.gov).
 
 You can check the automation status by clicking the `Actions` tab near the top of any repo page. IMAGE A history of automation runs is shown. The top item should have your newly published Release's title. A green checkmark indicates successful completion. A red X indicates a failure. Various yellow icons indicate that the automation is actively running.
 
