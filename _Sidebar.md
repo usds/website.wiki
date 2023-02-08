@@ -7,6 +7,7 @@
   * [Images: creative direction & types](./Images:-Creative-Direction-&-Types)
   * [Resources Page Content (WIP)](./Resources-Page-Content-(W.I.P.))
   * [Writing YML](./Writing-YML)
+  * [Publishing a Release to usds.gov](./Publishing-a-Release-to-usds.gov)
 * [2022-2023 Refresh](./Refresh-2022-2023)
   * [Discovery documents from previous efforts](./Discovery-Resources)
   * [Engineering resources](./Engineering-Resources)
