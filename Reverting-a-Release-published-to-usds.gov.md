@@ -19,3 +19,5 @@ _1. Click the action's name_ in the left sidebar.
 _2. Click the gray `Run workflow` button_ and a dropdown appears.
 
 _3. Click the green `Run workflow` button_ and the process begins. Do *not* change the Branch setting to anything but `master`.
+
+This will start automation that puts the contents of the second most recently published Release onto `usds.gov`. The process typically takes about 90 seconds.
