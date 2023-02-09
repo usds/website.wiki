@@ -49,7 +49,7 @@ _3. Click the `Generate release notes` button._ This expands the description wit
 
 _4. Click the green `Publish release` button_ at the bottom. 
 
-This will start automation that puts the contents identified by the new Release tag onto usds.gov. The process typically takes about 90 seconds.
+This will start automation that puts the contents identified by the new Release tag onto `usds.gov`. The process typically takes about 90 seconds.
 
 # Checking results and automation status
 
@@ -57,7 +57,7 @@ This will start automation that puts the contents identified by the new Release 
 
 If the new content is problematic, broken, does not render as expected, etc. you can "undo" this process by following [this process](./Reverting-a-Release-published-to-usds.gov).
 
-You can check the automation status by clicking the `Actions` tab near the top of any repo page. IMAGE A history of automation runs is shown. The top item should have your newly published Release's title. A green checkmark indicates successful completion. A red X indicates a failure. Various yellow icons indicate that the automation is actively running.
+You can check the automation status by clicking the `Actions` tab near the top of any repo page. A history of automation runs is shown. The top item should have your newly published Release's title. A green checkmark indicates successful completion. A red X indicates a failure. Various yellow icons indicate that the automation is actively running.
 
 Diagnosing and troubleshooting automation problems is beyond the scope of this document.
 
@@ -69,6 +69,6 @@ As the word implies, the title of a Release is a human-friendly summary of the R
 
 As the markdown editor on the page indicates, the Release description is a place for information that is as fancy and extensive as you need.
 
-Feel free to attach files to the page for creating Releases. If you wish you can save a draft Release rather than publishing, but the Release contents will not go to usds.gov unless/until the Release is published.
+Feel free to attach files to the page for creating Releases. If you wish you can save a draft Release rather than publishing, but the Release contents will not go to `usds.gov` unless/until the Release is published.
 
 Except for the specific instructions given here, don't change any of the defaults for any of the settings when creating a Release.
