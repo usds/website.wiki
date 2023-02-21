@@ -1,6 +1,7 @@
 :house: [usds.gov Wiki](./Home)
 * Adding and Editing Content
   * [Adding a simple page](./Adding-a-simple-page)
+  * [Refreshing base images for visual tests](./Refreshing-base-images-for-visual-tests)
   * [Adding people (carousel and pages)](./Adding-People-(carousel-and-pages))
   * [Adding projects (carousel and pages)](./Adding-projects-(carousel-and-pages))
   * [File naming for carousel content](./File-naming-for-carousel-content)
