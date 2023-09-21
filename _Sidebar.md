@@ -11,8 +11,3 @@
   * [Writing YML](./Writing-YML)
   * [Publishing a Release to usds.gov](./Publishing-a-Release-to-usds.gov)
   * [Reverting a Release Published to usds.gov](./Reverting-a-Release-published-to-usds.gov)
-* [2022-2023 Refresh](./Refresh-2022-2023)
-  * [Discovery documents from previous efforts](./Discovery-Resources)
-  * [Engineering resources](./Engineering-Resources)
-  * Meeting Notes
-    * [Introduction](./Meeting-Introduction-2022-12-16): 2022-12-16
